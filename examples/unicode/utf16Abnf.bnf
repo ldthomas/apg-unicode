@@ -1,0 +1,6 @@
+start     = left text 1*(start text) right / left text right
+left      = %x7b
+right     = %x7d
+text      = *(mlp / pairs)
+mlp       = %x20-7a / %x7c / %x7e-d7ff / %xe000-ffff ; Multi Lingual Plane
+pairs     = %xd800-dbff %xdc00-dfff ; surrogate pairs

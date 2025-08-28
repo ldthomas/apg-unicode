@@ -1,0 +1,7 @@
+start     = left text 1*(start text) right / left text right
+left      = %s"{"
+right     = %s"}"
+text      = *(ascii / greek / emoticons)
+ascii     = %d32-122/ %d124 / %d126
+greek     = %x391-3a1 / %x3a3-3a9 / %x3b1-3c9
+emoticons = %x1f600-1f64f

@@ -1,0 +1,9 @@
+Start    = cat-test / rep-test / rnm-test / udt-test
+cat-test = cat-name %s"@"     ; %d64
+rep-test = 1*(rep-name %s"#") ; %d35
+rnm-test = rnm-name %s"&"     ; %d38
+udt-test = u_udt %s"$"        ; %d36  u_udt will be written to accept: name
+cat-name = name
+rep-name = name
+rnm-name = name
+name     = %d65-90 *(%d65-90 / %d97-122 / %d48-57)

@@ -1,0 +1,10 @@
+start     = left text 1*(start text) right / left text right
+left      = %s"{"
+right     = %s"}"
+text      = *(ascii / greek / emoticons)
+ascii     = %d32-122/ %d124 / %d126
+greek     = %xcf %xb0-bf / %xce-cf %x80-bf
+            ; %x370-3ff the Greek Unicode plane
+emoticons = %xf0 %x9f %x98 %x80-bf / %xf0 %x9f %x99 %x80-8f
+            ; %x1f600-1f64f primary emoticon plane
+

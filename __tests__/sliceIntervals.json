@@ -1,0 +1,402 @@
+{
+  "undef, undef": {
+    "start": null,
+    "end": null,
+    "indexStart": 0,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "0123456789"
+  },
+  "undef, 0": {
+    "start": null,
+    "end": 0,
+    "indexStart": 0,
+    "indexEnd": 0,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "undef, 5": {
+    "start": null,
+    "end": 5,
+    "indexStart": 0,
+    "indexEnd": 5,
+    "string": "0123456789",
+    "substring": "01234"
+  },
+  "undef, 10": {
+    "start": null,
+    "end": 10,
+    "indexStart": 0,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "0123456789"
+  },
+  "undef, 11": {
+    "start": null,
+    "end": 11,
+    "indexStart": 0,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "0123456789"
+  },
+  "undef, -4": {
+    "start": null,
+    "end": -4,
+    "indexStart": 0,
+    "indexEnd": 6,
+    "string": "0123456789",
+    "substring": "012345"
+  },
+  "undef, -11": {
+    "start": null,
+    "end": -11,
+    "indexStart": 0,
+    "indexEnd": 0,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "0, undef": {
+    "start": 0,
+    "end": null,
+    "indexStart": 0,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "0123456789"
+  },
+  "0, 0": {
+    "start": 0,
+    "end": 0,
+    "indexStart": 0,
+    "indexEnd": 0,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "0, 5": {
+    "start": 0,
+    "end": 5,
+    "indexStart": 0,
+    "indexEnd": 5,
+    "string": "0123456789",
+    "substring": "01234"
+  },
+  "0, 10": {
+    "start": 0,
+    "end": 10,
+    "indexStart": 0,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "0123456789"
+  },
+  "0, 11": {
+    "start": 0,
+    "end": 11,
+    "indexStart": 0,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "0123456789"
+  },
+  "0, -4": {
+    "start": 0,
+    "end": -4,
+    "indexStart": 0,
+    "indexEnd": 6,
+    "string": "0123456789",
+    "substring": "012345"
+  },
+  "0, -11": {
+    "start": 0,
+    "end": -11,
+    "indexStart": 0,
+    "indexEnd": 0,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "5, undef": {
+    "start": 5,
+    "end": null,
+    "indexStart": 5,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "56789"
+  },
+  "5, 0": {
+    "start": 5,
+    "end": 0,
+    "indexStart": 5,
+    "indexEnd": 5,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "5, 5": {
+    "start": 5,
+    "end": 5,
+    "indexStart": 5,
+    "indexEnd": 5,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "5, 10": {
+    "start": 5,
+    "end": 10,
+    "indexStart": 5,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "56789"
+  },
+  "5, 11": {
+    "start": 5,
+    "end": 11,
+    "indexStart": 5,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "56789"
+  },
+  "5, -4": {
+    "start": 5,
+    "end": -4,
+    "indexStart": 5,
+    "indexEnd": 6,
+    "string": "0123456789",
+    "substring": "5"
+  },
+  "5, -11": {
+    "start": 5,
+    "end": -11,
+    "indexStart": 5,
+    "indexEnd": 5,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "11, undef": {
+    "start": 11,
+    "end": null,
+    "indexStart": 10,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "11, 0": {
+    "start": 11,
+    "end": 0,
+    "indexStart": 10,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "11, 5": {
+    "start": 11,
+    "end": 5,
+    "indexStart": 10,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "11, 10": {
+    "start": 11,
+    "end": 10,
+    "indexStart": 10,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "11, 11": {
+    "start": 11,
+    "end": 11,
+    "indexStart": 10,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "11, -4": {
+    "start": 11,
+    "end": -4,
+    "indexStart": 10,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "11, -11": {
+    "start": 11,
+    "end": -11,
+    "indexStart": 10,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "-4, undef": {
+    "start": -4,
+    "end": null,
+    "indexStart": 6,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "6789"
+  },
+  "-4, 0": {
+    "start": -4,
+    "end": 0,
+    "indexStart": 6,
+    "indexEnd": 6,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "-4, 5": {
+    "start": -4,
+    "end": 5,
+    "indexStart": 6,
+    "indexEnd": 6,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "-4, 10": {
+    "start": -4,
+    "end": 10,
+    "indexStart": 6,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "6789"
+  },
+  "-4, 11": {
+    "start": -4,
+    "end": 11,
+    "indexStart": 6,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "6789"
+  },
+  "-4, -4": {
+    "start": -4,
+    "end": -4,
+    "indexStart": 6,
+    "indexEnd": 6,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "-4, -11": {
+    "start": -4,
+    "end": -11,
+    "indexStart": 6,
+    "indexEnd": 6,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "-11, undef": {
+    "start": -11,
+    "end": null,
+    "indexStart": 0,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "0123456789"
+  },
+  "-11, 0": {
+    "start": -11,
+    "end": 0,
+    "indexStart": 0,
+    "indexEnd": 0,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "-11, 5": {
+    "start": -11,
+    "end": 5,
+    "indexStart": 0,
+    "indexEnd": 5,
+    "string": "0123456789",
+    "substring": "01234"
+  },
+  "-11, 10": {
+    "start": -11,
+    "end": 10,
+    "indexStart": 0,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "0123456789"
+  },
+  "-11, 11": {
+    "start": -11,
+    "end": 11,
+    "indexStart": 0,
+    "indexEnd": 10,
+    "string": "0123456789",
+    "substring": "0123456789"
+  },
+  "-11, -4": {
+    "start": -11,
+    "end": -4,
+    "indexStart": 0,
+    "indexEnd": 6,
+    "string": "0123456789",
+    "substring": "012345"
+  },
+  "-11, -11": {
+    "start": -11,
+    "end": -11,
+    "indexStart": 0,
+    "indexEnd": 0,
+    "string": "0123456789",
+    "substring": ""
+  },
+  "String.slice() ex. slice(1,8)": {
+    "start": 1,
+    "end": 8,
+    "indexStart": 1,
+    "indexEnd": 8,
+    "string": "The morning is upon us.",
+    "substring": "he morn"
+  },
+  "String.slice() ex. slice(4, -2)": {
+    "start": 4,
+    "end": -2,
+    "indexStart": 4,
+    "indexEnd": 21,
+    "string": "The morning is upon us.",
+    "substring": "morning is upon u"
+  },
+  "String.slice() ex. slice(12)": {
+    "start": 12,
+    "end": null,
+    "indexStart": 12,
+    "indexEnd": 23,
+    "string": "The morning is upon us.",
+    "substring": "is upon us."
+  },
+  "String.slice() ex. slice(30)": {
+    "start": 30,
+    "end": null,
+    "indexStart": 23,
+    "indexEnd": 23,
+    "string": "The morning is upon us.",
+    "substring": ""
+  },
+  "String.slice() ex. slice(-3)": {
+    "start": -3,
+    "end": null,
+    "indexStart": 20,
+    "indexEnd": 23,
+    "string": "The morning is upon us.",
+    "substring": "us."
+  },
+  "String.slice() ex. slice(-3, -1)": {
+    "start": -3,
+    "end": -1,
+    "indexStart": 20,
+    "indexEnd": 22,
+    "string": "The morning is upon us.",
+    "substring": "us"
+  },
+  "String.slice() ex. slice(0, -1)": {
+    "start": 0,
+    "end": -1,
+    "indexStart": 0,
+    "indexEnd": 22,
+    "string": "The morning is upon us.",
+    "substring": "The morning is upon us"
+  },
+  "String.slice() ex. slice(4, -1)": {
+    "start": 4,
+    "end": -1,
+    "indexStart": 4,
+    "indexEnd": 22,
+    "string": "The morning is upon us.",
+    "substring": "morning is upon us"
+  }
+}

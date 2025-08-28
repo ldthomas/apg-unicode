@@ -1,0 +1,14 @@
+;
+; single quotes are used for case-sensitive strings. ie 'version' = %s"version"
+;
+xml       = prolog element misc
+prolog    = [xml-decl] misc [doctype misc]
+xml-decl  = '<?xml' wsp 'xml info' owsp '?>'
+misc      = *(wsp / comment / pi)
+comment   = '<!--' wsp 'comment text' wsp '-->'
+pi        = '<?pi' wsp 'pi info' owsp '?>'
+doctype   = '<!DOCTYPE' wsp doc-name wsp '[' wsp 'internal subset' wsp ']' owsp '>'
+doc-name  = 'root'
+element   = '<root>' 'root text' '</root>'
+wsp       = 1*(%d32/ %d10 / %d13.10 / %d13)
+owsp      = *(%d32/ %d10 / %d13.10 / %d13)
