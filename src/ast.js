@@ -1,4 +1,4 @@
-*Always*// ## Abstract Syntax Tree (AST) Class Overview
+// ## Abstract Syntax Tree (AST) Class Overview
 
 // The `AST` class provides the core infrastructure for constructing and
 // traversing abstract syntax trees after successful parsing.

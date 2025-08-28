@@ -1,6 +1,6 @@
 {
   "name": "apg-unicode",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "JavaScript APG parser of Unicode code point arrays",
   "main": "index.js",
